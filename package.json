@@ -1,0 +1,31 @@
+{
+    "name": "digital-library-service",
+    "version": "1.0.0",
+    "description": "Digital Library Service for managing book inventory and user borrowing.",
+    "main": "dist/server.js",
+    "scripts": {
+        "start": "ts-node src/server.ts",
+        "build": "tsc"
+    },
+    "dependencies": {
+        "express": "^5.1.0",
+        "morgan": "^1.10.1"
+    },
+    "devDependencies": {
+        "@types/express": "^5.0.3",
+        "@types/node": "^22.18.3",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.2"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/navrajrrc/library_service.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/navrajrrc/library_service/issues"
+    },
+    "homepage": "https://github.com/navrajrrc/library_service#readme"
+}
